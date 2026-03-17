@@ -1,0 +1,28 @@
+{
+  "name": "stream-bridge-vscode",
+  "displayName": "Stream Bridge",
+  "description": "Envía datos de VSCode del proyecto al overlay de Twitch",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Stream Bridge",
+      "properties": {
+        "streamBridge.serverUrl": {
+          "type": "string",
+          "description": "URL del servidor stream-server"
+        }
+      }
+    }
+  },
+  "dependencies": {}
+}
