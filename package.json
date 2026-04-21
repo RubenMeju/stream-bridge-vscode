@@ -2,7 +2,7 @@
   "name": "stream-bridge-vscode",
   "displayName": "Stream Bridge",
   "description": "Envía datos de VSCode del proyecto al overlay de Twitch",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "publisher": "mejudev",
   "icon": "icon.png",
   "engines": {
